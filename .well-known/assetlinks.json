@@ -1,11 +1,16 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "app.blokaholic.twa",
       "sha256_cert_fingerprints": [
-        "A4:70:98:56:D3:F4:1E:45:C1:1E:7A:55:38:50:73:BB:65:93:7E:B4:CC:48:62:FE:49:E9:EE:D0:50:BC:CC:5D"
+        "A4:70:98:56:D3:F4:1E:45:C1:1E:7A:55:38:50:73:BB:65:93:7E:B4:CC:48:62:FE:49:E9:EE:D0:50:BC:CC:5D",
+        "8A:92:B7:DA:B9:DD:B5:03:69:11:2B:D9:98:E7:AF:E9:AC:86:8C:D7:21:79:0B:35:30:98:4A:02:14:AF:41:7B",
+        "CE:1B:39:2E:67:87:D1:5C:A1:8C:57:01:FA:86:98:55:C0:E4:9A:BC:73:B3:A7:BA:E8:8F:66:56:6B:A5:30:35",
+        "22:BD:A4:AC:7A:FA:31:B7:84:FB:65:FF:98:3B:3A:AE:CC:FC:98:B6:3C:3B:E5:6D:E6:CB:9A:9C:AE:1B:5E:FE"
       ]
     }
   }
